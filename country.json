@@ -1,0 +1,566 @@
+{
+  "name": "Israel",
+  "slug": "israel",
+  "iso2": "IL",
+  "accent": "#0038B8",
+  "capital": "Jerusalem",
+  "officialName": "State of Israel",
+  "tagline": "Caretaker cabinet desks for kupot holim, teudat zehut, and Bituah Leumi",
+  "population": "≈10 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Kupat holim and health-basket steps written for the Ministry of Health during the caretaker period",
+    "Teudat zehut and status questions pointed at the Population and Immigration Authority",
+    "District and locality routing for Jerusalem, Haifa, and Tel Aviv"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "interior",
+    "finance",
+    "welfare",
+    "transport"
+  ],
+  "nationalFocus": "Keeping health-basket, teudat zehut, and Bituah Leumi questions on the caretaker ministry that still administers them.",
+  "geo": {
+    "levels": [
+      "District",
+      "Subdistrict",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Jerusalem District",
+        "districts": [
+          {
+            "name": "Jerusalem",
+            "areas": [
+              "Rehavia",
+              "Talpiot",
+              "Ein Kerem"
+            ]
+          },
+          {
+            "name": "Beit Shemesh",
+            "areas": [
+              "Ramat Beit Shemesh",
+              "Old City",
+              "Givat Sharett"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tel Aviv District",
+        "districts": [
+          {
+            "name": "Tel Aviv-Yafo",
+            "areas": [
+              "Florentin",
+              "Ramat Aviv",
+              "Jaffa"
+            ]
+          },
+          {
+            "name": "Ramat Gan",
+            "areas": [
+              "Bialik",
+              "Ramat Chen",
+              "City Center"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Haifa District",
+        "districts": [
+          {
+            "name": "Haifa",
+            "areas": [
+              "Hadar",
+              "Carmel Center",
+              "Bat Galim"
+            ]
+          },
+          {
+            "name": "Hadera",
+            "areas": [
+              "Givat Olga",
+              "City Center",
+              "Beit Eliezer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern District",
+        "districts": [
+          {
+            "name": "Nazareth",
+            "areas": [
+              "Old Market",
+              "Salesian",
+              "Kfaryasif Road"
+            ]
+          },
+          {
+            "name": "Tiberias",
+            "areas": [
+              "Kiryat Shmuel",
+              "Old City",
+              "Upper Tiberias"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southern District",
+        "districts": [
+          {
+            "name": "Beersheba",
+            "areas": [
+              "Old City",
+              "Ramot",
+              "Neve Ze'ev"
+            ]
+          },
+          {
+            "name": "Eilat",
+            "areas": [
+              "North Beach",
+              "City Center",
+              "Shahamon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central District",
+        "districts": [
+          {
+            "name": "Petah Tikva",
+            "areas": [
+              "Kfar Ganim",
+              "Ein Ganim",
+              "City Center"
+            ]
+          },
+          {
+            "name": "Rishon LeZion",
+            "areas": [
+              "Neve Hof",
+              "Ramot",
+              "Old City"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic currently under a caretaker government. The Knesset dissolved after the 27 October 2026 election and a new coalition has not replaced the outgoing cabinet.",
+  "executive": "Benjamin Netanyahu is caretaker prime minister after his bloc lost its Knesset majority in the 27 October 2026 election. President Isaac Herzog is head of state. Ministries continue under the caretaker rules of the thirty-seventh government. Verified 2 December 2026.",
+  "repoDescription": "Israel caretaker-government desk for the Ministry of Health, the Population and Immigration Authority, Bituah Leumi, and the other ministries still issuing documents.",
+  "sources": [
+    "https://www.gov.il/en",
+    "https://en.wikipedia.org/wiki/Thirty-seventh_government_of_Israel"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health sets the health basket and supervises the four public health funds that insure residents.",
+      "services": [
+        {
+          "name": "Health fund enrollment",
+          "description": "A resident joins or switches among Clalit, Maccabi, Meuhedet, and Leumit Residents of Israel file this with Ministry of Health."
+        },
+        {
+          "name": "Health basket complaint",
+          "description": "A patient asks whether a treatment is inside the public health basket Residents of Israel file this with Ministry of Health."
+        },
+        {
+          "name": "Vaccination record from the tipat halav",
+          "description": "Parents request the child-clinic vaccination record used for school Residents of Israel file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts Health fund enrollment when the applicant lives outside the main city",
+        "A Health basket complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination record from the tipat halav after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health fund enrollment packet, matching the civil identity record.",
+        "Scan Health basket complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health fund enrollment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident joins or switches among Clalit, Maccabi, Meuhedet, and Leumit Residents of Israel file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health fund enrollment form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health fund enrollment at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs state, state-religious, and recognized schools and the bagrut examination system.",
+      "services": [
+        {
+          "name": "School registration",
+          "description": "Parents register a child in the municipal or ministry school channel for the coming year Residents of Israel file this with Ministry of Education."
+        },
+        {
+          "name": "Bagrut certificate extract",
+          "description": "A graduate requests a bagrut certificate extract from the examinations wing Residents of Israel file this with Ministry of Education."
+        },
+        {
+          "name": "Special-education eligibility",
+          "description": "A family asks the placement committee about special-education eligibility Residents of Israel file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts School registration when the applicant lives outside the main city",
+        "A Bagrut certificate extract file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Special-education eligibility after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School registration packet, matching the civil identity record.",
+        "Scan Bagrut certificate extract supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents register a child in the municipal or ministry school channel for the coming year Residents of Israel file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School registration form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School registration at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The Ministry of Interior, through the Population and Immigration Authority, issues the teudat zehut and records personal status.",
+      "services": [
+        {
+          "name": "Teudat zehut issue",
+          "description": "Residents apply for or replace the identity card at the Population and Immigration Authority Residents of Israel file this with Ministry of Interior."
+        },
+        {
+          "name": "Address update on the population registry",
+          "description": "A household updates the registered address after a move Residents of Israel file this with Ministry of Interior."
+        },
+        {
+          "name": "Status extract",
+          "description": "Someone requests a population-registry extract for a bank, school, or marriage file Residents of Israel file this with Ministry of Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts Teudat zehut issue when the applicant lives outside the main city",
+        "A Address update on the population registry file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Status extract after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Teudat zehut issue packet, matching the civil identity record.",
+        "Scan Address update on the population registry supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Teudat zehut issue",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents apply for or replace the identity card at the Population and Immigration Authority Residents of Israel file this with Ministry of Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Teudat zehut issue form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Teudat zehut issue at Ministry of Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Receipt",
+      "description": "The Ministry of Finance oversees the Israel Tax Authority, which collects income tax and VAT.",
+      "services": [
+        {
+          "name": "Income tax assessment",
+          "description": "A resident files or reviews an income-tax assessment with the Israel Tax Authority Residents of Israel file this with Ministry of Finance."
+        },
+        {
+          "name": "VAT dealer file",
+          "description": "A business opens or updates a VAT dealer file Residents of Israel file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax coordination",
+          "description": "An employee files tax coordination when working for more than one employer Residents of Israel file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts Income tax assessment when the applicant lives outside the main city",
+        "A VAT dealer file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax coordination after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Income tax assessment packet, matching the civil identity record.",
+        "Scan VAT dealer file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Income tax assessment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident files or reviews an income-tax assessment with the Israel Tax Authority Residents of Israel file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Income tax assessment form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Income tax assessment at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "welfare",
+      "name": "Ministry of Welfare and Social Security",
+      "icon": "HandHeart",
+      "description": "Social security policy and the National Insurance Institute, Bituah Leumi, pay old-age, child, and disability benefits.",
+      "services": [
+        {
+          "name": "Bituah Leumi old-age claim",
+          "description": "A person files an old-age benefit claim with the National Insurance Institute Residents of Israel file this with Ministry of Welfare and Social Security."
+        },
+        {
+          "name": "Child allowance update",
+          "description": "A parent updates family details that affect the child allowance Residents of Israel file this with Ministry of Welfare and Social Security."
+        },
+        {
+          "name": "Disability benefit file",
+          "description": "An applicant opens a general disability file with medical opinions attached Residents of Israel file this with Ministry of Welfare and Social Security."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts Bituah Leumi old-age claim when the applicant lives outside the main city",
+        "A Child allowance update file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Disability benefit file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Bituah Leumi old-age claim packet, matching the civil identity record.",
+        "Scan Child allowance update supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Bituah Leumi old-age claim",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person files an old-age benefit claim with the National Insurance Institute Residents of Israel file this with Ministry of Welfare and Social Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Bituah Leumi old-age claim form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Bituah Leumi old-age claim at Ministry of Welfare and Social Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport and Road Safety",
+      "icon": "Car",
+      "description": "The Ministry of Transport and Road Safety licenses drivers and vehicles and supervises public transport operators.",
+      "services": [
+        {
+          "name": "Driving licence renewal",
+          "description": "Drivers renew a licence at the licensing bureau Residents of Israel file this with Ministry of Transport and Road Safety."
+        },
+        {
+          "name": "Vehicle ownership transfer",
+          "description": "Buyer and seller transfer a vehicle at the licensing office Residents of Israel file this with Ministry of Transport and Road Safety."
+        },
+        {
+          "name": "Rav-Kav query",
+          "description": "A passenger asks which public-transport operator handles a Rav-Kav problem Residents of Israel file this with Ministry of Transport and Road Safety."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts Driving licence renewal when the applicant lives outside the main city",
+        "A Vehicle ownership transfer file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Rav-Kav query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence renewal packet, matching the civil identity record.",
+        "Scan Vehicle ownership transfer supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence renewal",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a licence at the licensing bureau Residents of Israel file this with Ministry of Transport and Road Safety."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence renewal form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence renewal at Ministry of Transport and Road Safety and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "construction-housing",
+      "name": "Ministry of Construction and Housing",
+      "icon": "Home",
+      "description": "Construction and Housing runs eligibility for public housing and purchase assistance programs.",
+      "services": [
+        {
+          "name": "Housing eligibility certificate",
+          "description": "A household asks for a certificate of eligibility for assistance Residents of Israel file this with Ministry of Construction and Housing."
+        },
+        {
+          "name": "Public housing waiting file",
+          "description": "An eligible household checks the public-housing waiting file Residents of Israel file this with Ministry of Construction and Housing."
+        },
+        {
+          "name": "Mechir Lamishtaken style lottery notice",
+          "description": "Buyers check a published price-and-eligibility housing lottery notice Residents of Israel file this with Ministry of Construction and Housing."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts Housing eligibility certificate when the applicant lives outside the main city",
+        "A Public housing waiting file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Mechir Lamishtaken style lottery notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Housing eligibility certificate packet, matching the civil identity record.",
+        "Scan Public housing waiting file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Housing eligibility certificate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks for a certificate of eligibility for assistance Residents of Israel file this with Ministry of Construction and Housing."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Housing eligibility certificate form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Housing eligibility certificate at Ministry of Construction and Housing and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aliyah-integration",
+      "name": "Ministry of Aliyah and Integration",
+      "icon": "Globe",
+      "description": "Aliyah and Integration handles new-immigrant absorption baskets and Hebrew-study referrals.",
+      "services": [
+        {
+          "name": "Absorption basket",
+          "description": "A new oleh asks which absorption-basket payment is still due Residents of Israel file this with Ministry of Aliyah and Integration."
+        },
+        {
+          "name": "Ulpan referral",
+          "description": "A newcomer requests a referral to a Hebrew ulpan Residents of Israel file this with Ministry of Aliyah and Integration."
+        },
+        {
+          "name": "Immigrant document conversion",
+          "description": "An oleh asks which foreign document must be converted for a local file Residents of Israel file this with Ministry of Aliyah and Integration."
+        }
+      ],
+      "commonIssues": [
+        "In Israel, which counter accepts Absorption basket when the applicant lives outside the main city",
+        "A Ulpan referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Immigrant document conversion after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Absorption basket packet, matching the civil identity record.",
+        "Scan Ulpan referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Absorption basket",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A new oleh asks which absorption-basket payment is still due Residents of Israel file this with Ministry of Aliyah and Integration."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Absorption basket form must match the identity document Israel already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Absorption basket at Ministry of Aliyah and Integration and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
